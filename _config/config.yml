@@ -1,0 +1,10 @@
+---
+Name: hardyakka-components
+---
+Mandrew\HardyakkaComponents\Controllers\ComponentPreviewController:
+  default_component: 'Navigation'
+  component_map:
+    navigation: 'Mandrew\HardyakkaComponents\Navigation\Navigation'
+    breadcrumbs: 'Mandrew\HardyakkaComponents\Breadcrumbs\Breadcrumbs'
+  default_component_css_files: []
+  component_css_files: []

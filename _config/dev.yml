@@ -1,0 +1,9 @@
+---
+Name: hardyakka-components-routes
+Only in: dev,test
+Before: '*'
+---
+SilverStripe\Control\Director:
+  rules:
+    'component': 'Mandrew\HardyakkaComponents\Controllers\ComponentPreviewController'
+    'component//$Action/$ID': 'Mandrew\HardyakkaComponents\Controllers\ComponentPreviewController'
